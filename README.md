@@ -12,6 +12,8 @@
   <a href="https://youssefhosni.gumroad.com/l/zhzbj"><img src="https://img.shields.io/badge/Get%20the%20book-on%20Gumroad-1D5C7A?style=for-the-badge&logo=gumroad&logoColor=white" alt="Get the book on Gumroad"></a>
 </p>
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. This book has its own page there: [Hands-on Docker for Data Science & AI Projects](https://todatabeyond.com/books/hands-on-docker-for-data-science-ai-projects).
+
 Every Dockerfile, Compose file and script printed in the book, one folder per chapter.
 Every command in the book was run before it was printed; `outputs/` holds those runs, so you can
 compare yours against them.
