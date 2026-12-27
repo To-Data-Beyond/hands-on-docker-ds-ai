@@ -3,13 +3,13 @@
 *From your first container to LLMs and AI agents* · by Youssef Hosni (To Data & Beyond)
 
 <p align="center">
-  <a href="https://youssefhosni.gumroad.com/l/zhzbj"><img src="assets/front-cover.jpg" alt="Front cover of Hands-on Docker for Data Science & AI Projects, 2nd Edition" width="45%"></a>
+  <a href="https://todatabeyond.com/books/hands-on-docker-for-data-science-ai-projects"><img src="assets/front-cover.jpg" alt="Front cover of Hands-on Docker for Data Science & AI Projects, 2nd Edition" width="45%"></a>
   &nbsp;
-  <a href="https://youssefhosni.gumroad.com/l/zhzbj"><img src="assets/back-cover.jpg" alt="Back cover of Hands-on Docker for Data Science & AI Projects, 2nd Edition" width="45%"></a>
+  <a href="https://todatabeyond.com/books/hands-on-docker-for-data-science-ai-projects"><img src="assets/back-cover.jpg" alt="Back cover of Hands-on Docker for Data Science & AI Projects, 2nd Edition" width="45%"></a>
 </p>
 
 <p align="center">
-  <a href="https://youssefhosni.gumroad.com/l/zhzbj"><img src="https://img.shields.io/badge/Get%20the%20book-on%20Gumroad-1D5C7A?style=for-the-badge&logo=gumroad&logoColor=white" alt="Get the book on Gumroad"></a>
+  <a href="https://todatabeyond.com/books/hands-on-docker-for-data-science-ai-projects"><img src="https://img.shields.io/badge/Get%20the%20book-on%20To%20Data%20%26%20Beyond-1D5C7A?style=for-the-badge" alt="Get the book on To Data & Beyond"></a>
 </p>
 
 > **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. This book has its own page there: [Hands-on Docker for Data Science & AI Projects](https://todatabeyond.com/books/hands-on-docker-for-data-science-ai-projects).
